@@ -1,0 +1,17 @@
+{
+    "name": "kordo/shoplite",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Kordo\\Shoplite\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Korniichuk Dominik",
+            "email": "kordominik1@gmail.com"
+        }
+    ],
+    "require": {}
+}
